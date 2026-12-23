@@ -137,7 +137,7 @@
     </a>
     <a
         class="arts-floating-action arts-floating-call"
-        href="tel:+919643386541"
+        href="tel:+917503016060"
         aria-label="Call us"
         title="Call"
     >
